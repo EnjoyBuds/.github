@@ -2,9 +2,9 @@
 
 # EnjoyBuds
 
-Sistema di localizzazione e comunicazione per squadre e gruppi.
+EnjoyBuds è un sistema di localizzazione e messaggistica per squadre e gruppi.
 
-I dispositivi EnjoyBuds comunicano via radio con stazioni dedicate, senza scheda SIM. Nell'area coperta dalla rete, chi coordina vede le posizioni sulla mappa, scambia messaggi e riceve le richieste di aiuto.
+I dispositivi comunicano via radio con stazioni dedicate, senza scheda SIM. Nell'area coperta dalla rete, chi coordina vede le posizioni sulla mappa, scambia messaggi e riceve le richieste di aiuto.
 
 - **[Safety & Industry](https://enjoybuds.it/it/safety/)**: Comuni, associazioni, eventi, cantieri e impianti industriali
 - **[Gamification & Tourism](https://enjoybuds.it/it/tourism/)**: team building, villaggi turistici, parchi e rifugi
